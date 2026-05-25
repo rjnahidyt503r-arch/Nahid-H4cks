@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "896723057776",
+    "firebase_url": "https://dark-ns-panel-7a3ca-default-rtdb.firebaseio.com",
+    "project_id": "dark-ns-panel-7a3ca",
+    "storage_bucket": "dark-ns-panel-7a3ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896723057776:android:519c0561323b54d14408b5",
+        "android_client_info": {
+          "package_name": "com.dark.ns.panel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896723057776-6jm1m67f3je9fa02aqbu8lhgtq7s5qdo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdKBnc7I1QIWIXgHKf0UBTV5HpemtJ1vk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896723057776-6jm1m67f3je9fa02aqbu8lhgtq7s5qdo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
